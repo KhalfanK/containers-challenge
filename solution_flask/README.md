@@ -20,6 +20,8 @@ This README file contains proof of my deployment of the app, as well as an expla
  
  
 # Explanation
+
+This app consists of a Flask web server and a Redis database running as two separate containers on a shared Docker network. Below are the step we took to make and deploy the app.
  
 ## 1. Creating Flask App
  
